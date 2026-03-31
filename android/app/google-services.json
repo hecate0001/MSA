@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "238723666489",
+    "project_id": "mob-app-2-f0bd0",
+    "storage_bucket": "mob-app-2-f0bd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238723666489:android:8a0f1a01a96a7ae11273e8",
+        "android_client_info": {
+          "package_name": "com.example.mob_app_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK6u42eVUefL5lw5kkU1ar4vNxBRYi5Wo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238723666489:android:1e357a20ab0341d81273e8",
+        "android_client_info": {
+          "package_name": "com.example.moby"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK6u42eVUefL5lw5kkU1ar4vNxBRYi5Wo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238723666489:android:7ba8db4f2ef6e2371273e8",
+        "android_client_info": {
+          "package_name": "om.example.mob_app_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK6u42eVUefL5lw5kkU1ar4vNxBRYi5Wo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
